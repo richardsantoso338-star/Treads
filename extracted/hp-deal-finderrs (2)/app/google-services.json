@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "956712051240",
+    "project_id": "gen-lang-client-0788017725",
+    "storage_bucket": "gen-lang-client-0788017725.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:956712051240:android:48276ae0cf66ad520ecb1d",
+        "android_client_info": {
+          "package_name": "id.hpdealfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMlaH3nesrcBzuvyFfLvRxn1qCM7pyRrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
